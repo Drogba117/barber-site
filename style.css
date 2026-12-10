@@ -988,7 +988,7 @@ footer {
   .about-badge-num { font-size: 34px; }
 
   .section-tag { font-size: 9px; letter-spacing: 3px; }
-  .section-title { font-size: clamp(46px, 13vw, 64px); }
+  .section-title { font-size: clamp(43px, 10vw, 60px); }
   .section-text { font-size: 17px; margin-bottom: 28px; }
   .feature { padding: 14px; gap: 12px; }
   .feature-text { font-size: 12px; line-height: 1.6; }
