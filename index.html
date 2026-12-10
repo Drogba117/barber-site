@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLAZE BARBERSHOP - Мастерство в каждом срезе</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="nav-logo">BLAZE<span>.</span></div>
+  <ul class="nav-links">
+    <li><a href="#about">О мастере</a></li>
+    <li><a href="#services">Услуги</a></li>
+    <li><a href="#certs">Сертификаты</a></li>
+    <li><a href="#gallery">Работы</a></li>
+    <li><a href="#contact">Контакты</a></li>
+  </ul>
+  <button class="nav-cta" onclick="document.getElementById('booking').scrollIntoView({behavior:'smooth'})">Записаться</button>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow">✦ Профессиональный барбер · Алматы</p>
+    <h1 class="hero-title">ТВОЙ<br>ЛУЧШИЙ<br><em>срез</em></h1>
+    <p class="hero-sub">Искусство мужского стиля. Каждая деталь - намерение. Каждый срез - характер.</p>
+    <div class="hero-actions">
+      <a href="#booking" class="btn-primary"><span>Записаться онлайн</span></a>
+      <a href="#gallery" class="btn-ghost">Смотреть работы</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-img-wrap">
+      <div class="hero-img" style="background: linear-gradient(135deg, #1a1a1a 0%, #2d2415 40%, #1a1209 100%); display:flex; align-items:center; justify-content:center; font-size: 160px; opacity:0.3;">✂</div>
+      <div class="hero-img-overlay"></div>
+    </div>
+  </div>
+  <div class="hero-stats">
+    <div class="stat">
+      <div class="stat-num">6+</div>
+      <div class="stat-label">Лет опыта</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">2K+</div>
+      <div class="stat-label">Клиентов</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">12</div>
+      <div class="stat-label">Сертификатов</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div><div class="divider-icon">✦</div><div class="divider-line"></div></div>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-visual reveal">
+    <div class="about-img-frame">
+      <div class="about-photo">
+        <img src="about.jpg" alt="Barber">
+      </div>
+      <div class="about-badge">
+        <div class="about-badge-num">6</div>
+        <div class="about-badge-text">лет</div>
+      </div>
+    </div>
+  </div>
+  <div class="about-content">
+    <p class="section-tag reveal">✦ О мастере</p>
+    <h2 class="section-title reveal reveal-delay-1">АЗАМАТ<br><em>Бакыт</em></h2>
+    <p class="section-text reveal reveal-delay-2">
+      Барбер с 8-летним стажем. Прошёл обучение в Москве, Стамбуле и Дубае. Специализируюсь на классических мужских стрижках, работе с бородой и современных fade-техниках.
+    </p>
+    <div class="about-features">
+      <div class="feature reveal reveal-delay-2">
+        <span class="feature-icon">✦</span>
+        <span class="feature-text">Сертифицированный мастер - 12 международных дипломов</span>
+      </div>
+      <div class="feature reveal reveal-delay-3">
+        <span class="feature-icon">✦</span>
+        <span class="feature-text">Специалист по fade, taper и классическим техникам</span>
+      </div>
+      <div class="feature reveal reveal-delay-4">
+        <span class="feature-icon">✦</span>
+        <span class="feature-text">Рейтинг 4.9 - более 500 отзывов на 2GIS и Instagram</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="services-header">
+    <div>
+      <p class="section-tag reveal">✦ Услуги</p>
+      <h2 class="section-title reveal reveal-delay-1">ПРАЙС<br><em>лист</em></h2>
+    </div>
+    <a href="#booking" class="btn-primary reveal"><span>Забронировать</span></a>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-num">01</div>
+      <div class="service-name">Классическая стрижка</div>
+      <div class="service-desc">Мытьё, стрижка, укладка. Полный уход за волосами с использованием профессиональных средств.</div>
+      <div class="service-price">3 500 <span>тг</span></div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">02</div>
+      <div class="service-name">Fade + Укладка</div>
+      <div class="service-desc">Идеальный градиент от кожи до длины. Skin fade, low fade, high fade — любой вариант.</div>
+      <div class="service-price">4 500 <span>тг</span></div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">03</div>
+      <div class="service-name">Коррекция бороды</div>
+      <div class="service-desc">Формирование, моделирование и уход. Горячее полотенце и масло в подарок.</div>
+      <div class="service-price">2 500 <span>тг</span></div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-num">04</div>
+      <div class="service-name">Комплекс: стрижка + борода</div>
+      <div class="service-desc">Полное преображение. Стрижка, fade, оформление бороды и финальная укладка.</div>
+      <div class="service-price">6 500 <span>тг</span></div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-num">05</div>
+      <div class="service-name">Детская стрижка</div>
+      <div class="service-desc">Для мальчиков до 12 лет. Аккуратно, быстро, без слёз. Конфета в подарок!</div>
+      <div class="service-price">2 000 <span>тг</span></div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-num">06</div>
+      <div class="service-name">Чёрная маска</div>
+      <div class="service-desc">Глубокое очищение пор лица. Профессиональный уход для чистой кожи.</div>
+      <div class="service-price">1 800 <span>тг</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATES -->
+<section class="certs" id="certs">
+  <div class="certs-header">
+    <p class="section-tag reveal">✦ Образование</p>
+    <h2 class="section-title reveal reveal-delay-1">СЕРТИФИКАТЫ<br><em>и дипломы</em></h2>
+  </div>
+  <div class="certs-grid">
+    <div class="cert-card reveal">
+      <div class="cert-ribbon">Топ</div>
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Master Barber Course</div>
+      <div class="cert-issuer">Barber Institute, Москва</div>
+      <div class="cert-year">2019</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-1">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Fade & Taper Masterclass</div>
+      <div class="cert-issuer">Istanbul Barber Academy</div>
+      <div class="cert-year">2020</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-2">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Beard Artistry</div>
+      <div class="cert-issuer">Dubai Grooming School</div>
+      <div class="cert-year">2021</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-3">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Classic Cuts Advanced</div>
+      <div class="cert-issuer">London Barber Guild</div>
+      <div class="cert-year">2022</div>
+    </div>
+    <div class="cert-card reveal">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Skin Fade Specialist</div>
+      <div class="cert-issuer">Wahl Professional, РФ</div>
+      <div class="cert-year">2022</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-1">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Чемпионат барберов</div>
+      <div class="cert-issuer">BarberFest Алматы</div>
+      <div class="cert-year">2023 - 2 место</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-2">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Scalp Treatment Pro</div>
+      <div class="cert-issuer">L'Oréal Professional</div>
+      <div class="cert-year">2023</div>
+    </div>
+    <div class="cert-card reveal reveal-delay-3">
+      <span class="cert-icon">✦</span>
+      <div class="cert-title">Hot Towel & Shave</div>
+      <div class="cert-issuer">Barber School KZ</div>
+      <div class="cert-year">2024</div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="gallery-header">
+    <p class="section-tag reveal">✦ Портфолио</p>
+    <h2 class="section-title reveal reveal-delay-1">МОИ<br><em>работы</em></h2>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg,#1a1209,#2d2415);">
+        <div class="gallery-placeholder-icon">✦</div>
+        <div class="gallery-placeholder-text">Fade</div>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">Skin Fade + Укладка</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg,#111,#1f1f1f);">
+        <div class="gallery-placeholder-icon">✦</div>
+        <div class="gallery-placeholder-text">Classic</div>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">Классика</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg,#1a1209,#0f0e0b);">
+        <div class="gallery-placeholder-icon">✦</div>
+        <div class="gallery-placeholder-text">Beard</div>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">Коррекция бороды</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg,#181818,#282010);">
+        <div class="gallery-placeholder-icon">✦</div>
+        <div class="gallery-placeholder-text">Taper</div>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">Low Taper</div></div>
+    </div>
+    <div class="gallery-item">
+      <div class="gallery-placeholder" style="background: linear-gradient(135deg,#1a1209,#2a1f08);">
+        <div class="gallery-placeholder-icon">✦</div>
+        <div class="gallery-placeholder-text">Combo</div>
+      </div>
+      <div class="gallery-overlay"><div class="gallery-label">Комплекс + Борода</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="booking" id="booking">
+  <div class="booking-content">
+    <p class="section-tag reveal">✦ Запись</p>
+    <h2 class="booking-title reveal reveal-delay-1">ЗАПИШИСЬ<br>К <em>мастеру</em></h2>
+    <p class="booking-text reveal reveal-delay-2">Выбери удобный способ записи - онлайн, через мессенджер или позвони напрямую. Ответ в течение нескольких минут.</p>
+    <div class="booking-links">
+      <a href="https://wa.me/77001234567?text=Хочу%20записаться%20на%20стрижку" class="booking-link reveal" target="_blank">
+        <span class="booking-link-icon">✦</span>
+        <div class="booking-link-info">
+          <div class="booking-link-title">WhatsApp</div>
+          <div class="booking-link-sub">Быстрая запись в мессенджере</div>
+        </div>
+        <span class="booking-link-arrow">→</span>
+      </a>
+      <a href="https://instagram.com/blaze.barber" class="booking-link reveal reveal-delay-1" target="_blank">
+        <span class="booking-link-icon">✦</span>
+        <div class="booking-link-info">
+          <div class="booking-link-title">Instagram</div>
+          <div class="booking-link-sub">@blaze.barber - DM для записи</div>
+        </div>
+        <span class="booking-link-arrow">→</span>
+      </a>
+      <a href="tel:+77001234567" class="booking-link reveal reveal-delay-2">
+        <span class="booking-link-icon">✦</span>
+        <div class="booking-link-info">
+          <div class="booking-link-title">Позвонить</div>
+          <div class="booking-link-sub">+7 (700) 123-45-67</div>
+        </div>
+        <span class="booking-link-arrow">→</span>
+      </a>
+    </div>
+  </div>
+  <div class="booking-service-area reveal reveal-delay-1">
+    <span class="booking-service-icon">✦</span>
+    <div class="booking-service-title">ОНЛАЙН-ЗАПИСЬ</div>
+    <p class="booking-service-desc">Выбери удобное время, услугу и мастера - всё через сервис онлайн-записи. Быстро и без звонков.</p>
+    <!-- ЗАМЕНИ ССЫЛКУ НИЖЕ НА СВОЙ СЕРВИС (Yclients, Dikidi, СБИС и т.д.) -->
+    <a href="https://YOUR_BOOKING_SERVICE_LINK" class="booking-service-btn" target="_blank">
+      <span>Перейти к записи ✦</span>
+    </a>
+    <div class="booking-divider"></div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="reviews-header">
+    <p class="section-tag">✦ Отзывы</p>
+    <h2 class="section-title reveal reveal-delay-1">ЧТО ГОВОРЯТ<br><em>клиенты</em></h2>
+  </div>
+  <div class="reviews-track" id="reviewsTrack">
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Лучший барбер в Алматы. Хожу уже 3 года. Аскар всегда понимает что нужно, не надо ничего объяснять — видит сам.</p><div class="review-author"><div class="review-avatar">Д</div><div><div class="review-name">Данияр К.</div><div class="review-date">2GIS · 2 недели назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Сделал fade с нуля — результат огонь. Атмосфера в барбершопе расслабленная, музыка норм. Буду приходить регулярно.</p><div class="review-author"><div class="review-avatar">Р</div><div><div class="review-name">Руслан А.</div><div class="review-date">Instagram · месяц назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Взял комплекс — стрижка + борода. Доволен на 100%. Очень аккуратная работа, руки золотые. Рекомендую всем!</p><div class="review-author"><div class="review-avatar">А</div><div><div class="review-name">Артур М.</div><div class="review-date">Google · 3 недели назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Привёл сына — обслужили отлично, ребёнок не капризничал. Быстро, аккуратно и с улыбкой. Зачёт!</p><div class="review-author"><div class="review-avatar">Е</div><div><div class="review-name">Ержан Б.</div><div class="review-date">2GIS · месяц назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Skin fade получился идеальный. Мастер объяснил как укладывать дома. Дополнительный плюс — горячее полотенце после стрижки.</p><div class="review-author"><div class="review-avatar">С</div><div><div class="review-name">Санжар У.</div><div class="review-date">Instagram · 2 месяца назад</div></div></div></div>
+    <!-- Дубликаты для бесконечного скролла -->
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Лучший барбер в Алматы. Хожу уже 3 года. Аскар всегда понимает что нужно, не надо ничего объяснять — видит сам.</p><div class="review-author"><div class="review-avatar">Д</div><div><div class="review-name">Данияр К.</div><div class="review-date">2GIS · 2 недели назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Сделал fade с нуля — результат огонь. Атмосфера в барбершопе расслабленная, музыка норм. Буду приходить регулярно.</p><div class="review-author"><div class="review-avatar">Р</div><div><div class="review-name">Руслан А.</div><div class="review-date">Instagram · месяц назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Взял комплекс — стрижка + борода. Доволен на 100%. Очень аккуратная работа, руки золотые. Рекомендую всем!</p><div class="review-author"><div class="review-avatar">А</div><div><div class="review-name">Артур М.</div><div class="review-date">Google · 3 недели назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Привёл сына — обслужили отлично, ребёнок не капризничал. Быстро, аккуратно и с улыбкой. Зачёт!</p><div class="review-author"><div class="review-avatar">Е</div><div><div class="review-name">Ержан Б.</div><div class="review-date">2GIS · месяц назад</div></div></div></div>
+    <div class="review-card"><span class="review-quote">"</span><div class="review-stars">★★★★★</div><p class="review-text">Skin fade получился идеальный. Мастер объяснил как укладывать дома. Дополнительный плюс — горячее полотенце после стрижки.</p><div class="review-author"><div class="review-avatar">С</div><div><div class="review-name">Санжар У.</div><div class="review-date">Instagram · 2 месяца назад</div></div></div></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-info">
+    <p class="section-tag reveal">✦ Контакты</p>
+    <h2 class="section-title reveal reveal-delay-1">КАК НАС<br><em>найти</em></h2>
+    <div class="contact-items">
+      <div class="contact-item reveal reveal-delay-1">
+        <div class="contact-item-icon">✦</div>
+        <div>
+          <div class="contact-item-label">Адрес</div>
+          <div class="contact-item-value">ул. Абая 14, ТЦ "Мега", 2 этаж, бутик 218, Алматы</div>
+        </div>
+      </div>
+      <div class="contact-item reveal reveal-delay-2">
+        <div class="contact-item-icon">✦</div>
+        <div>
+          <div class="contact-item-label">Телефон</div>
+          <div class="contact-item-value"><a href="tel:+77001234567">+7 (700) 123-45-67</a></div>
+        </div>
+      </div>
+      <div class="contact-item reveal reveal-delay-2">
+        <div class="contact-item-icon">✦</div>
+        <div>
+          <div class="contact-item-label">Instagram</div>
+          <div class="contact-item-value"><a href="https://instagram.com/blaze.barber" target="_blank">@blaze.barber</a></div>
+        </div>
+      </div>
+      <div class="contact-item reveal reveal-delay-3">
+        <div class="contact-item-icon">✦</div>
+        <div>
+          <div class="contact-item-label">WhatsApp</div>
+          <div class="contact-item-value"><a href="https://wa.me/77001234567" target="_blank">Написать в WhatsApp</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="contact-hours reveal reveal-delay-2">
+    <p class="section-tag">✦ Часы работы</p>
+    <h3 class="section-title" style="font-size:42px; margin-top:20px;">РАСПИСАНИЕ</h3>
+    <div class="hours-grid">
+      <div class="hours-row"><span class="hours-day">Понедельник</span><span class="hours-time">10:00 — 21:00</span></div>
+      <div class="hours-row"><span class="hours-day">Вторник</span><span class="hours-time">10:00 — 21:00</span></div>
+      <div class="hours-row"><span class="hours-day">Среда</span><span class="hours-time">10:00 — 21:00</span></div>
+      <div class="hours-row"><span class="hours-day">Четверг</span><span class="hours-time">10:00 — 21:00</span></div>
+      <div class="hours-row"><span class="hours-day">Пятница</span><span class="hours-time">10:00 — 22:00</span></div>
+      <div class="hours-row"><span class="hours-day">Суббота</span><span class="hours-time">10:00 — 22:00</span></div>
+      <div class="hours-row closed"><span class="hours-day">Воскресенье</span><span class="hours-time">Выходной</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">BLAZE<span>.</span></div>
+  <div class="footer-text">© 2024 Blaze Barbershop · Алматы · Все права защищены</div>
+  <div class="footer-socials">
+    <a href="https://instagram.com/blaze.barber" class="social-btn" target="_blank">✦</a>
+    <a href="https://wa.me/77001234567" class="social-btn" target="_blank">✦</a>
+    <a href="tel:+77001234567" class="social-btn">✦</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
