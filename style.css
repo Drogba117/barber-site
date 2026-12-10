@@ -859,3 +859,220 @@ footer {
 ::-webkit-scrollbar-track { background: var(--black); }
 ::-webkit-scrollbar-thumb { background: var(--gold-dim); }
 ::-webkit-scrollbar-thumb:hover { background: var(--gold); }
+
+/* RESPONSIVE ADAPTATION */
+.nav-toggle {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid rgba(201,168,76,0.35);
+  background: transparent;
+  cursor: pointer;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  z-index: 102;
+}
+.nav-toggle span {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: var(--gold);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+.nav-toggle.active span:first-child { transform: translateY(6px) rotate(45deg); }
+.nav-toggle.active span:nth-child(2) { opacity: 0; }
+.nav-toggle.active span:last-child { transform: translateY(-6px) rotate(-45deg); }
+
+.gallery-item > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 220px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.gallery-item:hover > img { transform: scale(1.04); }
+.about-photo { min-height: 360px; aspect-ratio: 4 / 5; overflow: hidden; }
+.about-photo img { min-height: 100%; }
+
+@media (max-width: 1100px) {
+  nav { padding: 20px 36px; }
+  .nav-links { gap: 22px; }
+  .about, .booking { gap: 56px; }
+  .about, .services, .certs, .gallery, .booking, .reviews, .contact { padding-left: 36px; padding-right: 36px; }
+  .services-grid { grid-template-columns: repeat(2, 1fr); }
+  .certs-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-grid { grid-template-columns: repeat(3, 1fr); }
+  .gallery-item:first-child { grid-column: span 2; grid-row: span 1; aspect-ratio: 3 / 4; }
+  .hero-left { padding-left: 36px; padding-right: 28px; }
+  .hero-stats { right: 36px; gap: 30px; }
+}
+
+@media (max-width: 760px) {
+  body { cursor: auto; }
+  .cursor, .cursor-ring { display: none; }
+
+  nav {
+    padding: 16px 22px;
+    background: rgba(8,8,8,0.97);
+    backdrop-filter: blur(20px);
+  }
+  .nav-logo { font-size: 26px; }
+  .nav-toggle { display: flex; margin-left: auto; }
+  .nav-cta { display: none; }
+
+  .nav-links {
+    position: absolute;
+    top: 100%; left: 0; right: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    padding: 8px 22px 18px;
+    background: rgba(8,8,8,0.98);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-8px);
+    transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+  }
+  .nav-links.open { opacity: 1; visibility: visible; transform: translateY(0); }
+  .nav-links li { border-top: 1px solid rgba(201,168,76,0.1); }
+  .nav-links a { display: block; padding: 15px 2px; font-size: 11px; }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    padding-bottom: 0;
+  }
+  .hero-left { padding: 132px 24px 54px; min-height: 650px; }
+  .hero-title { font-size: clamp(72px, 19vw, 112px); margin-bottom: 24px; }
+  .hero-eyebrow { font-size: 9px; letter-spacing: 3px; margin-bottom: 24px; }
+  .hero-sub { font-size: 18px; margin-bottom: 34px; max-width: 340px; }
+  .hero-actions { flex-wrap: wrap; gap: 18px; }
+  .btn-primary { padding: 15px 25px; font-size: 11px; }
+  .btn-ghost { font-size: 10px; }
+
+  .hero-right { position: absolute; inset: 0; z-index: 0; opacity: 0.34; }
+  .hero-img-wrap { opacity: 1; }
+  .hero-img-overlay {
+    background: linear-gradient(to right, rgba(8,8,8,0.9), rgba(8,8,8,0.25)),
+                linear-gradient(to top, var(--black) 0%, transparent 60%);
+  }
+  .hero-left { z-index: 2; }
+
+  .hero-stats {
+    position: relative;
+    inset: auto;
+    grid-column: 1;
+    justify-content: space-around;
+    gap: 12px;
+    padding: 0 18px 34px;
+    background: var(--black);
+  }
+  .stat-num { font-size: 40px; }
+  .stat-label { font-size: 8px; letter-spacing: 1.5px; }
+  .divider { padding: 0 24px; gap: 12px; }
+
+  .about, .services, .certs, .gallery, .booking, .reviews, .contact {
+    padding: 78px 24px;
+  }
+
+  .about { grid-template-columns: 1fr; gap: 54px; }
+  .about-visual { max-width: 460px; width: 100%; margin: 0 auto; }
+  .about-img-frame { padding: 14px; }
+  .about-photo { min-height: 300px; }
+  .about-badge { width: 88px; height: 88px; right: -8px; bottom: -12px; }
+  .about-badge-num { font-size: 34px; }
+
+  .section-tag { font-size: 9px; letter-spacing: 3px; }
+  .section-title { font-size: clamp(46px, 13vw, 64px); }
+  .section-text { font-size: 17px; margin-bottom: 28px; }
+  .feature { padding: 14px; gap: 12px; }
+  .feature-text { font-size: 12px; line-height: 1.6; }
+
+  .services-header {
+    align-items: flex-start;
+    gap: 24px;
+    flex-direction: column;
+    margin-bottom: 38px;
+  }
+  .services-grid { grid-template-columns: 1fr; gap: 2px; }
+  .service-card { padding: 34px 28px; }
+  .service-num { font-size: 52px; margin-bottom: 16px; }
+  .service-name { font-size: 24px; }
+  .service-desc { font-size: 12px; }
+
+  .certs-header { margin-bottom: 38px; }
+  .certs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .cert-card { padding: 28px 14px; }
+  .cert-icon { font-size: 30px; margin-bottom: 14px; }
+  .cert-title { font-size: 16px; }
+  .cert-issuer { font-size: 9px; letter-spacing: 1px; line-height: 1.5; }
+  .cert-year { font-size: 11px; }
+
+  .gallery-header { margin-bottom: 34px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 4px; }
+  .gallery-item, .gallery-item:first-child {
+    grid-column: auto;
+    grid-row: auto;
+    aspect-ratio: 3 / 4;
+  }
+  .gallery-item > img { min-height: 0; }
+  .gallery-overlay {
+    opacity: 1;
+    padding: 12px;
+    background: linear-gradient(to top, rgba(8,8,8,0.78), transparent 65%);
+  }
+  .gallery-label { font-size: 14px; }
+
+  .booking { grid-template-columns: 1fr; gap: 42px; }
+  .booking-title { font-size: clamp(54px, 15vw, 78px); }
+  .booking-text { font-size: 17px; margin-bottom: 30px; }
+  .booking-link { padding: 17px 18px; gap: 14px; }
+  .booking-link-title { font-size: 13px; }
+  .booking-link-sub { font-size: 11px; line-height: 1.5; }
+  .booking-service-area { padding: 42px 24px; }
+  .booking-service-title { font-size: 36px; }
+  .booking-service-btn { padding: 17px 20px; font-size: 11px; letter-spacing: 2px; }
+
+  .reviews-header { margin-bottom: 38px; }
+  .review-card { width: min(82vw, 340px); padding: 28px 24px; }
+  .review-text { font-size: 16px; }
+
+  .contact { grid-template-columns: 1fr; gap: 54px; }
+  .contact-items { gap: 22px; margin-top: 30px; }
+  .contact-item { gap: 14px; }
+  .contact-item-value { font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; }
+  .contact-hours .section-title { font-size: 36px !important; }
+  .hours-row { padding: 13px 12px; gap: 12px; }
+  .hours-day, .hours-time { font-size: 11px; }
+
+  footer {
+    padding: 34px 24px;
+    flex-direction: column;
+    gap: 18px;
+    text-align: center;
+  }
+  .footer-logo { font-size: 28px; }
+  .footer-text { font-size: 10px; line-height: 1.6; }
+}
+
+@media (max-width: 380px) {
+  .hero-left { padding-left: 18px; padding-right: 18px; }
+  .hero-title { font-size: 68px; }
+  .about, .services, .certs, .gallery, .booking, .reviews, .contact {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+  .certs-grid { grid-template-columns: 1fr; }
+  .gallery-label { font-size: 12px; }
+}
+
+@media (hover: none), (pointer: coarse) {
+  body { cursor: auto; }
+  .cursor, .cursor-ring { display: none; }
+  .gallery-overlay { opacity: 1; }
+}
