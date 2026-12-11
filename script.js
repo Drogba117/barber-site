@@ -1,3 +1,4 @@
+
 // CUSTOM CURSOR — desktop only
 const cursor = document.getElementById('cursor');
 const cursorRing = document.getElementById('cursorRing');
@@ -55,9 +56,9 @@ if (navToggle && navLinks) {
     navToggle.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
   });
 
-  navLinks.querySelectorAll('a').forEach(link =>
-    link.addEventListener('click', closeMenu)
-  );
+  navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
 
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') closeMenu();
